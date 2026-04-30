@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --sand: #f7f7f8;
+  --ink: #1b1b1d;
+  --ember: #6e6e73;
+  --mint: #6e6e73;
+  --sun: #ededf0;
+  --midnight: #0f0f10;
+  --paper: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--sand);
+  --color-foreground: var(--ink);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+}
+
+body {
+  background: var(--sand);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+}
+
+.bg-sand {
+  background: var(--sand);
+}
+
+.text-ink {
+  color: var(--ink);
+}
+
+.font-display {
+  font-family: var(--font-display), "Times New Roman", serif;
+}
+
+.hero-shell {
+  background: var(--sand);
+}
+
+.nav-link {
+  transition: color 200ms ease;
+}
+
+.nav-link:hover {
+  color: var(--ember);
+}
+
+.card-shadow {
+  box-shadow: 0 12px 30px rgba(17, 17, 17, 0.08);
+}
